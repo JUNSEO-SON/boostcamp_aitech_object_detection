@@ -1,0 +1,12 @@
+# --- 실험 로깅 ---
+wandb
+rich
+
+# --- 모델링 & 유틸 ---
+timm
+einops
+pycocotools
+
+# --- 데이터 처리 ---
+albumentations
+opencv-python-headless<4.11

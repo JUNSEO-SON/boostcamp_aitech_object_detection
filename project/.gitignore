@@ -1,0 +1,51 @@
+# Data
+dataset/
+data/
+*.json
+!dataset/*.md
+!dataset/.gitkeep
+
+# Models and Weights
+*.pth
+*.pt
+*.pkl
+*.ckpt
+
+# Logs and Outputs
+work_dirs/
+runs/
+wandb/
+*.log
+train_log*.txt
+nohup.out
+.temp/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+env/
+venv/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Project specific
+baseline/mmdetection/result_images/
+baseline/mmdetection/output_csv/
+*.png
+!baseline/mmdetection/confusion_matrix_analysis.png
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.so
